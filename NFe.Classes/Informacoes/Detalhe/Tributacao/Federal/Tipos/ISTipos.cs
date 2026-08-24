@@ -47,6 +47,13 @@ namespace NFe.Classes.Informacoes.Detalhe.Tributacao.Federal.Tipos
         /// </summary>
         [Description("Tributada integralmente")]
         [XmlEnum("000")]
-        Is000
+        Is000,
+        /// <summary>
+        ///     000 - Tributada integralmente
+        /// </summary>
+        [Description("Suspensão")]
+        [XmlEnum("550")]
+        Is550
+
     }
 }

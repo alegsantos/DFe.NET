@@ -51,7 +51,15 @@ namespace NFe.Classes.Informacoes.Detalhe.Tributacao
         {
             return GetPropDecimalValue(icms, "vICMSST");
         }
+        public static decimal GetIcmsPercentRedStValue(this ICMSBasico icms)
+        {
+            return GetPropDecimalValue(icms, "pRedBCST");
+        }
 
+        public static decimal GetIpiBase(this IPIBasico ipi)
+        {
+            return GetPropDecimalValue(ipi, "vBC");
+        }
         public static decimal GetIpiPercent(this IPIBasico ipi)
         {
             return GetPropDecimalValue(ipi, "pIPI");
@@ -62,11 +70,27 @@ namespace NFe.Classes.Informacoes.Detalhe.Tributacao
             return GetPropDecimalValue(ipi, "vIPI");
         }
 
+        public static decimal GetPisBase(this PISBasico pis)
+        {
+            return GetPropDecimalValue(pis, "vBC");
+        }
+        public static decimal GetPisPercent(this PISBasico pis)
+        {
+            return GetPropDecimalValue(pis, "pPIS");
+        }
         public static decimal GetPisValue(this PISBasico pis)
         {
             return GetPropDecimalValue(pis, "vPIS");
         }
 
+        public static decimal GetCofinsBase(this COFINSBasico cofins)
+        {
+            return GetPropDecimalValue(cofins, "vBC");
+        }
+        public static decimal GetCofinsPercent(this COFINSBasico cofins)
+        {
+            return GetPropDecimalValue(cofins, "pCOFINS");
+        }
         public static decimal GetCofinsValue(this COFINSBasico cofins)
         {
             return GetPropDecimalValue(cofins, "vCOFINS");
